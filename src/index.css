@@ -1,0 +1,248 @@
+
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap');
+
+* {
+    box-sizing: border-box;
+}
+
+
+.logo {
+    position: absolute;
+    top: 0;
+    right: 0;
+}
+
+.logo img {
+    width: 80px;
+    height: 80px;
+}
+
+.usage-table{
+    display: flex;
+}
+
+
+body {
+    margin: 0;
+    min-height: 100vh;
+    padding: 0 5% 35px;
+
+    background: #17191C;
+
+    font-family: 'Inter', sans-serif;
+    color: white;
+}
+
+.info-text p {
+    color: white;
+}
+
+
+
+/* Hauptstruktur */
+.app {
+    width: 100%;
+    min-height: calc(100vh - 70px);
+
+    display: flex;
+    flex-direction: column;
+    align-items: stretch;
+    gap: 30px;
+
+    position: relative;
+    z-index: 1;
+}
+
+/* Header */
+.header {
+    text-align: center;
+    padding: 20px;
+}
+
+h1 {
+    font-size: clamp(42px, 5vw, 65px);
+    font-weight: 800;
+    margin: 0;
+    color: #ffd166;
+    letter-spacing: 2px;
+}
+
+
+
+
+h2 {
+    font-size: 19px;
+    font-weight: 400;
+    color: #ddd5ed;
+    margin-top: 10px;
+}
+
+/* Hauptbereich */
+.container {
+    width: 100%;
+    flex: 1;
+
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+
+    background: rgba(255, 255, 255, 0.09);
+    backdrop-filter: blur(15px);
+
+    border: 1px solid rgba(255, 255, 255, 0.15);
+    border-radius: 25px;
+
+    padding: 35px 5%;
+
+    box-shadow: 0 15px 50px rgba(0, 0, 0, 0.25);
+}
+
+/* Überschriften */
+h3 {
+    font-size: clamp(21px, 2.5vw, 28px);
+    margin-top: 15px;
+    margin-bottom: 30px;
+}
+
+.gradient-text {
+    background: linear-gradient(110deg, #FCE4F1 0%, #F48BC5 50%, #E83E98 100%);
+
+    -webkit-background-clip: text;
+    background-clip: text;
+    color: transparent;
+    -webkit-text-fill-color: transparent;
+}
+
+/* Buttons */
+button {
+    background: transparent;
+    color: white;
+
+    border: solid 1px white;
+    border-radius: 12px;
+
+    padding: 14px 28px;
+    margin: 8px;
+
+    font-family: inherit;
+    font-size: 16px;
+    font-weight: 700;
+
+    cursor: pointer;
+    transition: all 0.25s ease;
+}
+
+button:hover {
+    transform: translateY(-3px);
+}
+
+button:active {
+    transform: scale(0.96);
+}
+
+button.active {
+    background: green;
+    border: none;
+    color: white;
+    box-shadow: 0 0 15px rgba(0, 128, 0, 0.35)
+}
+
+#ilias-btn:hover{
+    color: gold;
+    border: solid 1px gold;
+}
+
+/* Installationsanleitung */
+ol {
+    width: 100%;
+    max-width: 1100px;
+    padding-left: 35px;
+    text-align: left;
+}
+
+li {
+    padding: 12px 10px;
+    margin-bottom: 12px;
+    color: #eee8f5;
+    line-height: 1.8;
+}
+
+
+/* Links */
+a {
+    color: #60A5FA;
+    font-weight: 600;
+    text-decoration: none;
+    margin: 0 5px;
+    transition: 0.2s ease;
+}
+
+a:hover {
+    text-decoration: underline;
+}
+
+/* Installationsbilder */
+li img {
+    display: inline-block;
+    width: auto;
+    max-width: 100%;
+    max-height: 350px;
+    object-fit: contain;
+
+    margin: 12px 10px;
+    border-radius: 12px;
+
+    border: 1px solid rgba(255, 255, 255, 0.2);
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.25);
+}
+
+/* Hinweistext */
+.container p {
+    color: #ddd5ed;
+    line-height: 1.7;
+}
+
+/* Zurück-Button */
+.footer {
+    text-align: center;
+    padding: 10px 20px;
+}
+
+.footer p {
+    color: #d4cce2;
+    font-size: 14px;
+    line-height: 1.7;
+}
+
+/* Mobile */
+@media (max-width: 600px) {
+    body {
+        padding: 15px;
+    }
+
+    .app {
+        gap: 15px;
+    }
+
+    .container {
+        padding: 25px 15px;
+    }
+
+    h2 {
+        font-size: 16px;
+    }
+
+    ol {
+        padding-left: 25px;
+    }
+
+    li img {
+        max-height: 280px;
+        margin: 8px 0;
+    }
+
+    button {
+        max-width: 100%;
+    }
+}

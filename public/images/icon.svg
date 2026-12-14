@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1248 1248">
+    <defs>
+        <linearGradient id="body" x1=".35" y1="0" x2=".65" y2="1"><stop stop-color="#f4edf7" offset="0"/><stop offset=".55" stop-color="#e7dcef"/><stop offset="1" stop-color="#b895df"/></linearGradient>
+        <linearGradient id="arm" x2=".2" y2="1"><stop stop-color="#f7edf6" offset="0"/><stop offset="1" stop-color="#bfa0d5"/></linearGradient>
+        <linearGradient id="gold" x1="0" y1=".4" x2="1" y2=".55"><stop stop-color="#c87900" offset="0"/><stop offset=".25" stop-color="#ffb900"/><stop offset=".51" stop-color="#ffe66b"/><stop offset=".7" stop-color="#ffc400"/><stop offset="1" stop-color="#e58c00"/></linearGradient>
+        <radialGradient id="ring" cx=".4" cy=".25" r=".8"><stop stop-color="#fff18b" offset="0"/><stop offset=".48" stop-color="#ffd322"/><stop offset=".8" stop-color="#ffb600"/><stop offset="1" stop-color="#d98200"/></radialGradient>
+        <radialGradient id="blush"><stop stop-color="#ff7095" stop-opacity=".8" offset="0"/><stop offset="1" stop-color="#ff7095" stop-opacity="0"/></radialGradient>
+        <filter id="shadow" x="-30%" y="-30%" width="160%" height="160%"><feDropShadow dx="0" dy="12" stdDeviation="13" flood-color="#30172e" flood-opacity=".35"/></filter>
+    </defs>
+    <path d="M446 363 C505 264 589 225 682 244 C795 257 858 346 885 471 C908 595 924 718 978 839 C1033 961 973 1005 901 965 C854 939 834 920 800 961 C758 1012 694 1013 651 978 C609 941 590 930 554 972 C510 1015 457 994 435 951 C399 880 408 788 405 696 C398 570 386 465 446 363 Z" fill="url(#body)" filter="url(#shadow)"/>
+    <ellipse cx="486" cy="532" rx="59" ry="51" fill="url(#blush)"/><ellipse cx="730" cy="451" rx="64" ry="54" fill="url(#blush)"/>
+    <g fill="none" stroke="#4b2c42" stroke-linecap="round"><path d="M454 419 Q467 395 490 387 M609 340 Q636 328 660 342" stroke-width="12"/><path d="M457 489 Q505 516 540 454 M618 425 Q671 460 708 395" stroke-width="18"/><path d="M554 515 Q612 541 646 480" stroke="#722b50" stroke-width="14"/></g>
+    <g transform="rotate(-10 355 440)" filter="url(#shadow)"><path d="M302 400 H417 V962 Q417 999 380 999 H347 Q314 999 314 962 V932 H240 Q218 932 218 907 V878 Q218 854 240 854 H314 V797 H240 Q218 797 218 773 V742 Q218 718 240 718 H314 V400 Z" fill="url(#gold)" stroke="#e5a020" stroke-width="3"/>
+        <path d="M360 139 A165 165 0 1 1 359.9 469 A165 165 0 1 1 360 139 Z M360 232 A73 73 0 1 0 360.1 378 A73 73 0 1 0 360 232 Z" fill="url(#ring)" fill-rule="evenodd" stroke="#ffd45a" stroke-width="4"/>
+        <path d="M242 229 Q305 140 407 173" fill="none" stroke="#fff6bd" stroke-width="12" stroke-linecap="round" opacity=".85"/><path d="M296 354 Q360 421 427 354" fill="none" stroke="#fff0a0" stroke-width="8" opacity=".7"/><path d="M362 484 V950" fill="none" stroke="#fff09b" stroke-width="9" stroke-linecap="round" opacity=".5"/>
+    </g>
+    <path d="M328 532 C282 516 258 557 263 596 C267 638 297 669 334 686 C313 654 326 638 350 609 C379 574 365 542 328 532 Z" fill="url(#arm)" filter="url(#shadow)"/>
+    <path d="M771 565 C677 601 579 636 472 614 C422 603 394 626 407 674 C431 745 527 765 610 742 C687 722 751 687 797 630" fill="url(#arm)" filter="url(#shadow)"/>
+</svg>

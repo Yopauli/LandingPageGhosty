@@ -1,0 +1,107 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400" width="400" height="400" fill="none" stroke="#FFFFFF" stroke-width="3.5">
+  
+  <path d="M 40 350 Q 200 330 360 350" />
+  <path d="M 80 358 Q 200 345 320 358" stroke-width="2" />
+
+  
+  <rect x="135" y="230" width="130" height="113" />
+
+  
+  <path d="M 135 230 V 218 H 150 V 230 M 165 230 V 218 H 180 V 230 M 220 230 V 218 H 235 V 230 M 250 230 V 218 H 265 V 230" />
+
+  
+  <path d="M 178 343 V 295 A 22 22 0 0 1 222 295 V 343 H 211 C 209 337 205 335 200 335 C 195 335 191 337 189 343 Z" />
+  <path d="M 185 332 V 297 A 15 15 0 0 1 215 297 V 332" stroke-width="2" />
+
+  
+  <rect x="95" y="185" width="40" height="160" />
+  <polygon points="88,185 115,125 142,185" />
+  <line x1="115" y1="125" x2="115" y2="105" />
+  <polygon points="115,105 132,111 115,117" fill="#FFFFFF" />
+  <path d="M 110 235 V 220 A 5 5 0 0 1 120 220 V 235 Z" stroke-width="2.5" />
+  <path d="M 110 285 V 270 A 5 5 0 0 1 120 270 V 285 Z" stroke-width="2.5" />
+
+  
+  <rect x="265" y="185" width="40" height="160" />
+  <polygon points="258,185 285,125 312,185" />
+  <line x1="285" y1="125" x2="285" y2="105" />
+  <polygon points="285,105 302,111 285,117" fill="#FFFFFF" />
+  <path d="M 280 235 V 220 A 5 5 0 0 1 290 220 V 235 Z" stroke-width="2.5" />
+  <path d="M 280 285 V 270 A 5 5 0 0 1 290 270 V 285 Z" stroke-width="2.5" />
+
+  
+  <rect x="172" y="130" width="56" height="100" />
+  <polygon points="164,130 200,55 236,130" />
+  <line x1="200" y1="55" x2="200" y2="30" />
+  <polygon points="200,30 222,38 200,46" fill="#FFFFFF" />
+  <path d="M 193 175 V 155 A 7 7 0 0 1 207 155 V 175 Z" stroke-width="2.5" />
+  <circle cx="200" cy="200" r="7" stroke-width="2.5" />
+
+  
+  <path d="M 65 110 Q 70 110 70 105 Q 70 110 75 110 Q 70 110 70 115 Q 70 110 65 110 Z" stroke-width="2" />
+  <path d="M 330 95 Q 336 95 336 89 Q 336 95 342 95 Q 336 95 336 101 Q 336 95 330 95 Z" stroke-width="2" />
+  <circle cx="150" cy="75" r="2" fill="#FFFFFF" stroke="none" />
+  <circle cx="255" cy="80" r="2" fill="#FFFFFF" stroke="none" />
+
+  
+  <svg x="185" y="285" width="50" height="60" viewBox="200 120 848 920" fill="none" stroke="none">
+    <defs>
+      <linearGradient id="ghostBody" x1=".35" y1="0" x2=".65" y2="1">
+        <stop stop-color="#f4edf7" offset="0" />
+        <stop offset=".55" stop-color="#e7dcef" />
+        <stop offset="1" stop-color="#b895df" />
+      </linearGradient>
+      <linearGradient id="ghostArm" x2=".2" y2="1">
+        <stop stop-color="#f7edf6" offset="0" />
+        <stop offset="1" stop-color="#bfa0d5" />
+      </linearGradient>
+      <linearGradient id="ghostGold" x1="0" y1=".4" x2="1" y2=".55">
+        <stop stop-color="#c87900" offset="0" />
+        <stop offset=".25" stop-color="#ffb900" />
+        <stop offset=".51" stop-color="#ffe66b" />
+        <stop offset=".7" stop-color="#ffc400" />
+        <stop offset="1" stop-color="#e58c00" />
+      </linearGradient>
+      <radialGradient id="ghostRing" cx=".4" cy=".25" r=".8">
+        <stop stop-color="#fff18b" offset="0" />
+        <stop offset=".48" stop-color="#ffd322" />
+        <stop offset=".8" stop-color="#ffb600" />
+        <stop offset="1" stop-color="#d98200" />
+      </radialGradient>
+      <radialGradient id="ghostBlush">
+        <stop stop-color="#ff7095" stop-opacity=".8" offset="0" />
+        <stop offset="1" stop-color="#ff7095" stop-opacity="0" />
+      </radialGradient>
+    </defs>
+
+    
+    <path d="M446 363 C505 264 589 225 682 244 C795 257 858 346 885 471 C908 595 924 718 978 839 C1033 961 973 1005 901 965 C854 939 834 920 800 961 C758 1012 694 1013 651 978 C609 941 590 930 554 972 C510 1015 457 994 435 951 C399 880 408 788 405 696 C398 570 386 465 446 363 Z" fill="url(#ghostBody)" />
+
+    
+    <ellipse cx="486" cy="532" rx="59" ry="51" fill="url(#ghostBlush)" />
+    <ellipse cx="730" cy="451" rx="64" ry="54" fill="url(#ghostBlush)" />
+
+    
+    <g fill="none" stroke="#4b2c42" stroke-linecap="round">
+      <path d="M454 419 Q467 395 490 387 M609 340 Q636 328 660 342" stroke-width="12" />
+      <ellipse cx="503" cy="457" rx="22" ry="30" fill="#4b2c42" stroke="none" />
+      <ellipse cx="662" cy="396" rx="22" ry="30" fill="#4b2c42" stroke="none" />
+      <circle cx="496" cy="445" r="8" fill="#ffffff" stroke="none" />
+      <circle cx="655" cy="384" r="8" fill="#ffffff" stroke="none" />
+      <path d="M554 515 Q612 541 646 480" stroke="#722b50" stroke-width="14" />
+    </g>
+
+    
+    <g transform="rotate(-10 355 440)">
+      <path d="M302 400 H417 V962 Q417 999 380 999 H347 Q314 999 314 962 V932 H240 Q218 932 218 907 V878 Q218 854 240 854 H314 V797 H240 Q218 797 218 773 V742 Q218 718 240 718 H314 V400 Z" fill="url(#ghostGold)" stroke="#e5a020" stroke-width="3" />
+      <path d="M360 139 A165 165 0 1 1 359.9 469 A165 165 0 1 1 360 139 Z M360 232 A73 73 0 1 0 360.1 378 A73 73 0 1 0 360 232 Z" fill="url(#ghostRing)" fill-rule="evenodd" stroke="#ffd45a" stroke-width="4" />
+      <path d="M242 229 Q305 140 407 173" fill="none" stroke="#fff6bd" stroke-width="12" stroke-linecap="round" opacity=".85" />
+      <path d="M296 354 Q360 421 427 354" fill="none" stroke="#fff0a0" stroke-width="8" opacity=".7" />
+      <path d="M362 484 V950" fill="none" stroke="#fff09b" stroke-width="9" stroke-linecap="round" opacity=".5" />
+    </g>
+
+    
+    <path d="M328 532 C282 516 258 557 263 596 C267 638 297 669 334 686 C313 654 326 638 350 609 C379 574 365 542 328 532 Z" fill="url(#ghostArm)" />
+    <path d="M771 565 C677 601 579 636 472 614 C422 603 394 626 407 674 C431 745 527 765 610 742 C687 722 751 687 797 630" fill="url(#ghostArm)" />
+  </svg>
+</svg>
