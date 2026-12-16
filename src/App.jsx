@@ -51,6 +51,11 @@ function Footer() {
         <footer className="footer">
             <p>Du möchtest andere Anmeldungen automatisieren?
                 Dann melde dich bei uns ghosty.login@gmail.com </p>
+            <div className={"contact-data"}>
+                © 2026 Ghosty ·
+                <a href={"public/legal/datenschutz.html"} color={"#60A5FA"}> Datenschutzerklärung </a>
+                <a href={"public/legal/impressum.html"} color={"#60A5FA"} > Impressum </a>
+            </div>
         </footer>
     )
 }
@@ -60,7 +65,7 @@ function Install({onSelected, selected}) {
 
     return (
         <main className="container">
-            <h3 className={"gradient-text"}> Installationsanleitung für ILIAS Uni Marburg </h3>
+        <h3 className={"gradient-text"}> Installationsanleitung für ILIAS Uni Marburg </h3>
             <CompatibleOS onMobileActive={() => setMobileActive((state)=> !state)} mobileActive={mobileActive} selected={selected}/>
             <ReturnButton onSelected={onSelected}/>
             {mobileActive? <InstallMobile /> : <InstallDesktop /> }
@@ -83,7 +88,9 @@ function InstallDesktop(){
                     <a href={"#"} alt="Chrome Extension download"> ⬇️ Download </a>
                 </li>
                 <li> Lege dein persönliches Masterpasswort fest 🔐</li>
-                <li> Besuche <a href={"ilias.uni-marburg.de"}> https://ilias.uni-marburg.de/login.php </a>🌐</li>
+                <li> Besuche <a target="_blank"
+                                href={"https://ilias.uni-marburg.de/login.php"}
+                                alt={"Link uni marburg ilias"}> https://ilias.uni-marburg.de/login.php </a>🌐</li>
                 <li> <p>Öffne die Uni Marburg App und folge der Installationsanleitung </p>
                     <img src={"public/images/IMG_1504.jpg"} alt={"Mein Studium "}/>
                     <img src={"public/images/IMG_1505.jpg"} alt={"Zwei Faktor Authentisierung"}/>

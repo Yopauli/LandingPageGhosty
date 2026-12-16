@@ -168,11 +168,15 @@ li {
     line-height: 1.8;
 }
 
+.contact-data{
+    font-size: 15px;
+    display: flex;
+    justify-content: center;
+}
 
 /* Links */
 a {
     color: #60A5FA;
-    font-weight: 600;
     text-decoration: none;
     margin: 0 5px;
     transition: 0.2s ease;
