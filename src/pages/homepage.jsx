@@ -4,7 +4,7 @@ export default function Homepage() {
     const [selected, setSelected] = useState(true);
     return (
         <div className="app">
-            <div className={"logo"}> <img src={"public/images/icon.svg"} alt={"ghosty logo"}/></div>
+            <div className={"logo"}> <img src={"/images/icon.svg"} alt={"ghosty logo"}/></div>
             <Header/>
             {selected ?
                 <AvailableExtensions onSelected={() => setSelected((selected) => !selected)}/> :
@@ -36,7 +36,7 @@ function AvailableExtensions({onSelected}) {
         <main className="container">
             <h3 className={"gradient-text"}> verfügbare Login Erweiterungen </h3>
             <button id={"ilias-btn"} onClick={onSelected}> ILIAS Uni Marburg </button>
-            <img src={"public/images/gemini-svg-2.svg"} alt={"castle"}/>
+            <img src={"/images/gemini-svg-2.svg"} alt={"castle"}/>
             <div className={"info-text"}>
                 <p style={{color: "gold"}}> Wir haben keinen Zugriff auf deine Accountdaten! </p>
                 <p className={"gradient-text"}> Datenschutz liegt uns am Herzen, deshalb verlassen deine Login Daten verlassen niemals dein Gerät </p>
@@ -53,8 +53,8 @@ function Footer() {
                 Dann melde dich bei uns ghosty.login@gmail.com </p>
             <div className={"contact-data"}>
                 © 2026 Ghosty ·
-                <a href={"public/legal/datenschutz.html"} color={"#60A5FA"}> Datenschutzerklärung </a>
-                <a href={"public/legal/impressum.html"} color={"#60A5FA"} > Impressum </a>
+                <a href={"/legal/datenschutz.html"} color={"#60A5FA"}> Datenschutzerklärung </a>
+                <a href={"/legal/impressum.html"} color={"#60A5FA"} > Impressum </a>
             </div>
         </footer>
     )
