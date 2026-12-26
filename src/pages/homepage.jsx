@@ -92,11 +92,11 @@ function InstallDesktop(){
                                 href={"https://ilias.uni-marburg.de/login.php"}
                                 alt={"Link uni marburg ilias"}> https://ilias.uni-marburg.de/login.php </a>🌐</li>
                 <li> <p>Öffne die Uni Marburg App und folge der Installationsanleitung </p>
-                    <img src={"public/images/IMG_1504.jpg"} alt={"Mein Studium "}/>
-                    <img src={"public/images/IMG_1505.jpg"} alt={"Zwei Faktor Authentisierung"}/>
-                    <img src={"public/images/IMG_1506.jpg"} alt={"bearbeiten"}/>
-                    <img src={"public/images/IMG_1507.jpg"} alt={"auf das Token Feld klicken"}/>
-                    <img src={"public/images/IMG_1508.jpeg"} alt={"Base 32 Schlüssel kopieren"}/>
+                    <img src={"/images/IMG_1504.jpg"} alt={"Mein Studium "}/>
+                    <img src={"/images/IMG_1505.jpg"} alt={"Zwei Faktor Authentisierung"}/>
+                    <img src={"/images/IMG_1506.jpg"} alt={"bearbeiten"}/>
+                    <img src={"/images/IMG_1507.jpg"} alt={"auf das Token Feld klicken"}/>
+                    <img src={"/images/IMG_1508.jpeg"} alt={"Base 32 Schlüssel kopieren"}/>
                 </li>
                 <li> Trage den Schlüssel zusammen mit deinen Zugangsdaten in das Ghosty Formular auf ILIAS ein</li>
                 <li> klicke auf Verschlüsselt speichern 🔑</li>
