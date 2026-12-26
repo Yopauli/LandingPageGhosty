@@ -7,8 +7,7 @@ export default function App() {
     return (
         <Routes>
             <Route path={"/"} element={<Homepage/>}/>
-            <Route path={"/subcription/info"} element={<UpdateSubscriptionInfo/>}/>
-            <Route path={"/subcription/update"} element={<UpdateSubscription/>}/>
+            <Route path={"/updateSubscription"} element={<UpdateSubscription/>}/>
             </Routes>
 
     )
